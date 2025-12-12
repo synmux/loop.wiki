@@ -1,6 +1,6 @@
 # How to root your Loop
 
-_This guide has Robyn to thank. She thoroughly beat me to root and wrote [a great guide][robyn-guide] herself._
+_This guide has [Eva][eva] (for telling me about it) and [Robyn][robyn] (for writing the thing) to thank. She thoroughly beat me to root and wrote [a great guide][robyn-guide] herself._
 
 Download all the files in this repository. Have them to hand.
 
@@ -133,4 +133,6 @@ If you also want to relock the bootloader later because of that irritating warni
 
 Happy hacking. Don't blame me if your £1 speaker starts demanding tribute.
 
+[eva]: https://woof.tech/@eval
+[robyn]: https://bsky.app/profile/robyn.zip
 [robyn-guide]: https://robyn.zip/posts/2025-12-loop-speaker
