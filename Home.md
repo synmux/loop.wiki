@@ -11,7 +11,7 @@ Do you have anything to contribute to the repo or wiki? We'd love to have it!
 Please open a pull request for artifacts.
 
 > [!IMPORTANT]
-> Make sure to use [`git-lfs`](https://git-lfs.github.com) for any large binaries!
+> Make sure to use [`git-lfs`][git-lfs] for any large binaries!
 
 If you have changes for the wiki, it's publically writable. Go nuts.
 
@@ -26,12 +26,12 @@ If you have any difficulty contributing, please don't hesitate to [open an issue
 
 ### FAQ
 
-[The FAQ][faq] will be migrated to this wiki, but until then, [it's available here][faq].
+The [[FAQ]] has now been migrated to this wiki.
 
 ### Getting Root
 
-[[Getting Root]]
+There's a guide in [[Getting Root]].
 
 [loop]: https://loopdl.co.uk
-[faq]: https://notes.dave.io/loop
+[git-lfs]: https://git-lfs.github.com
 [new-issue]: https://github.com/daveio/loop/issues/new
