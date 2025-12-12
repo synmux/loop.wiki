@@ -1,5 +1,7 @@
 # How to root your Loop
 
+_This guide has Robyn to thank. She thoroughly beat me to root and wrote [a great guide][robyn-guide] herself._
+
 Download all the files in this repository. Have them to hand.
 
 Everything we do here, as long as something doesn't explode for no good reason, is reversible. You can flash the stock firmware and lock the bootloader and nobody needs to be any the wiser if you really want to.
@@ -130,3 +132,5 @@ I know this works, because after rooting it I realised I didn't actually care ab
 If you also want to relock the bootloader later because of that irritating warning on boot, `fastboot flashing lock` after flashing stock everything. Note: `fastboot oem lock` *doesn't* work. Or it didn't for me. Which I found a bit weird, because I used `fastboot oem unlock` to *unlock* the thing, but Android is a magical land full of mysteries.
 
 Happy hacking. Don't blame me if your £1 speaker starts demanding tribute.
+
+[robyn-guide]: https://robyn.zip/posts/2025-12-loop-speaker
