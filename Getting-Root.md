@@ -151,7 +151,7 @@ If things go sideways, you've got those boot backups. Flash them back with fastb
 
 I know this works, because after rooting it I realised I didn't actually care about having it rooted, and wanted it back to stock. I just flashed all the backups and everything was back to 'normal'.
 
-If you also want to relock the bootloader later because of that irritating warning on boot, `fastboot flashing lock` after flashing stock everything. Note: `fastboot oem lock` *doesn't* work. Or it didn't for me. Which I found a bit weird, because I used `fastboot oem unlock` to *unlock* the thing, but Android is a magical land full of mysteries.
+If you also want to relock the bootloader later because of that irritating warning on boot, `fastboot flashing lock` after flashing stock everything. Note: `fastboot oem lock` _doesn't_ work. Or it didn't for me. Which I found a bit weird, because I used `fastboot oem unlock` to _unlock_ the thing, but Android is a magical land full of mysteries.
 
 ## Best of luck
 
