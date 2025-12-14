@@ -4,6 +4,20 @@
 
 This is what I believe to be the canonical [Loop][loop] hacking wiki.
 
+## Guides
+
+### Use Cases
+
+[[How do you use yours?|Use Cases]]
+
+### FAQ
+
+The [[FAQ]] has now been migrated to this wiki.
+
+### Getting Root
+
+There's a guide in [[Getting Root]].
+
 ## Contributing
 
 Do you have anything to contribute to the repo or wiki? We'd love to have it!
@@ -21,16 +35,6 @@ If you have changes for the wiki, it's publically writable. Go nuts.
 > I wonder if that means it's a repo which all of GitHub has write access to. See if you can commit and push to it, and let me know. Cloning it as a repo is the only way to access the images, for example.
 
 If you have any difficulty contributing, please don't hesitate to [open an issue][new-issue] and I'll massage things appropriately.
-
-## Guides
-
-### FAQ
-
-The [[FAQ]] has now been migrated to this wiki.
-
-### Getting Root
-
-There's a guide in [[Getting Root]].
 
 [loop]: https://loopdl.co.uk
 [git-lfs]: https://git-lfs.github.com
