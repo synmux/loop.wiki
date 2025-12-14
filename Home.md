@@ -8,7 +8,9 @@ This is what I believe to be the canonical [Loop][loop] hacking wiki.
 
 ### Use Cases
 
-The Loop is incredibly versatile. [[How do you use yours?|Use Cases]]
+The Loop is incredibly versatile.
+
+[[How do you use yours?|Use Cases]]
 
 ### FAQ
 
