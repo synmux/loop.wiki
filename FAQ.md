@@ -10,9 +10,7 @@ I have absolutely no association with Loop, have no interests in their success o
 
 ### Is there anywhere people are getting together to talk about hacking this thing?
 
-A Discord is coming. If you want updates, drop your email address below.
-
-<iframe src="https://apption.co/app_forms/d2abf59c" style="width:100%; height:500px; border:0;"></iframe>
+A Discord is coming. If you want updates, [drop your email address here][email-form].
 
 ## Ordering
 
@@ -112,6 +110,10 @@ If you have any trouble, [**hit up their Support**][loop-support] and explain th
 If you don’t want it, cancel it as soon as possible. You’ll still have service for as long as the initial ‘trial’ provision gives you service - it just won’t renew.
 
 ## Device
+
+### Can it be rooted?
+
+[[It can!|Getting Root]]
 
 ### What network does it use?
 
@@ -1566,6 +1568,7 @@ CmaFree:            6488 kB
 ```
 
 [dave-io]: https://dave.io
+[email-form]: https://apption.co/app_forms/d2abf59c
 [loop-manage]: https://www.loopdl.co.uk/customer/manage
 [loop-support]: https://www.loopdl.co.uk/customer/support
 [aida64]: https://play.google.com/store/apps/details?id=com.finalwire.aida64
