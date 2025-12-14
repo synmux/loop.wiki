@@ -1,7 +1,5 @@
 # How to root your Loop
 
-## Attribution
-
 _This guide has [Eva][eva] (for telling me about it) and [Robyn][robyn] (for writing the thing) to thank. She thoroughly beat me to root and wrote [a great guide][robyn-guide] herself._
 
 ---
