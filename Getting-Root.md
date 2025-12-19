@@ -70,6 +70,12 @@ You'll also need a GSI image. I've included a known-good one in the repo (`ANDRO
 > [!NOTE]
 > The original instructions suggested using an Android 15 GSI image because that's what our core OS is running. When I tried this, it failed. Using an Android 16 GSI worked fine, at the cost of some UI weirdness - though it remains usable enough for our purposes.
 
+Copy the GSI to your device.
+
+```sh
+adb push ANDROID-16-system-td-arm64-vanilla.img.xz /sdcard/
+```
+
 Launch DSU Sideloader on the Loop. Point it to your GSI image, set userdata to something reasonable like 3GB (don't go nuts), and follow the prompts. It'll sideload the GSI and prompt you to reboot into it.
 
 This process, if you're coming back to Android fresh after being a dedicated Android hacker for years and then being taken in by the lure of iOS, is pretty cool. It doesn't touch the firmware partitions; you're not even overwriting the alternate firmware. It creates a virtual partition inside a file, and boots from that. This means that **loading a GSI does not inherently make any changes to your system**.
