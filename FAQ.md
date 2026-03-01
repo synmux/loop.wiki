@@ -45,7 +45,7 @@ We always thought that the £1 price point had to be limited, and this turned ou
 
 It’s UK only, from the UK site (https://www.loopdl.co.uk).
 
-However it also appears to be sold, or via a subscription method, by the telecoms company behind it in South Africa - https://www.rain.co.za). They may also be available in other countries listed on the LoopDL site (Singapore, and Philippines).
+However it also appears to be sold, or via a subscription method, by the telecoms company behind it in South Africa (https://www.rain.co.za). They may also be available in other countries listed on the LoopDL site (Singapore, and Philippines).
 
 There are services which will provide a UK mailing address and forward to you in another country, but you use those at your own risk. I can’t help with them.
 
